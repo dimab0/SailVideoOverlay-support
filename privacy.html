@@ -9,17 +9,20 @@
 <div class="bar"><img src="mark.png" alt=""><b>Sail Video Overlay</b><nav><a href="index.html">Help</a><a href="privacy.html">Privacy</a></nav></div>
 <div class="wrap">
 <h1>Privacy</h1>
-<p class="lede">Updated October 19, 2026. Short version: your footage and tracks are processed on your device and we never receive them.</p>
+<p class="lede">Updated November 28, 2026. Short version: your footage and tracks are processed on your device and we never receive them. From version 1.14 the app sends anonymous usage statistics, which you can switch off.</p>
 <h2>On your device</h2>
 <p>Videos you add, track files you import, and the videos the app renders are handled only on your iPhone or iPad. The app reads a video's recording time and location metadata to sync it with the tracks; that stays on the device. Your overlay settings are stored on the device.</p>
 <h2>Map tiles</h2>
 <p>To draw the fleet map the app downloads map images for the area your tracks cover from Esri (World Light Gray Canvas) and OpenSeaMap. Those requests include the tile coordinates, which reveal the general area, plus your IP address as with any web request. No identifier of yours is sent.</p>
+<h2>Anonymous usage statistics and crash reports</h2>
+<p>From version 1.14 the app sends anonymous usage statistics to our own server (a Cloudflare Worker run by the developer; no third-party analytics service) so we can tell how many people use the app and where it fails. It records counts and settings, such as: that the app was opened and for how long, which editor screens were used, that a track file was imported (its type, number of boats, length and number of points), that a clip was added (its length, resolution and how it synced), that a video was exported (the design choices, how long the export took and whether it failed), that a video was saved to Photos or shared (and to which kind of destination), errors (their type and code), and crash and performance summaries from Apple's MetricKit. Each event also carries the app version, iOS version, device model, your region setting, and the general area of the imported tracks rounded to about 10 km.</p>
+<p>It never sends your videos, track files, file names, boat names, titles or precise positions. You are identified only by a random ID made by the app on first launch; there is no account, no advertising identifier, and no tracking across apps or websites. Our server does not store IP addresses. The data is not sold or shared, and is not linked to your identity. You can turn it off at any time with "Share anonymous usage statistics" at the bottom of the project screen; switching it off also deletes anything still waiting to be sent.</p>
 <h2>Optional: WakeRoute results page</h2>
 <p>If you tap "Make a replay page on wakeroute.com", the GPS tracks you imported (never videos) and an optional title are uploaded to WakeRoute, a race-results service run by the same developer, to create a public results page reachable by its link. This happens only when you choose it. See <a href="https://wakeroute.com/privacy">wakeroute.com/privacy</a> for how that service stores data.</p>
 <h2>Sharing</h2>
 <p>When you save to Photos, share, or send to an Instagram Story, the video goes where you send it, under that app's terms.</p>
 <h2>What we don't do</h2>
-<p>No account, no analytics or advertising SDKs, no tracking across apps, no sale of data.</p>
+<p>No account, no third-party analytics or advertising SDKs, no tracking across apps, no sale of data.</p>
 <h2>Contact</h2>
 <p><a href="mailto:braznichenko@gmail.com">braznichenko@gmail.com</a></p>
 <p class="foot">© 2026 Dimitry Braznichenko</p>
